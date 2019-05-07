@@ -7,25 +7,25 @@ N. The resource availability of type r is represented by ar(t) at time step ∀t
 The mixed integer linear programming (MILP) for the multi-mode resource-constrained project scheduling problem (MRCPSP) is presented as follows, based on ([Klein 2000](https://www.springer.com/us/book/9780792386377); [Cheng et al. 2015](http://www.sciencedirect.com/science/article/pii/S0305054814001099)).
 
 Find
-\begin{linenomath*}
+
 \begin{equation}\label{eq:EQ01}
 x_{j,s,t}\in\{0, 1\},\; \forall j\in J,\; \forall s\in \{1,2,...,p_j\},\ \forall t\in[EFT_j,LFT_j]
 \end{equation}
-\end{linenomath*}
+
 
 so that the completion time (CT) of all restoration tasks is minimal. 
-\begin{linenomath*}\begin{equation}\label{eq:EQ02}
+\begin{equation}\label{eq:EQ02}
 \text{minimize } \Bigg( CT = \sum_{t=EFT_{n}}^{LFT_{n}} t\cdot x_{n,1,t} \Bigg)
-\end{equation}\end{linenomath*}
+\end{equation}
 
 subjected to
-\begin{linenomath*}\begin{equation}\label{eq:EQ03}
+\begin{equation}\label{eq:EQ03}
 \sum_{t = EFT_j}^{LFT_j} \sum_{s=1}^{p_j} x_{j,s,t} = 1,\; \forall j\in J
-\end{equation}\end{linenomath*}
+\end{equation}
 
-\begin{linenomath*}\begin{equation}\label{eq:EQ04}
+\begin{equation}\label{eq:EQ04}
 \sum_{t=EFT_i}^{LFT_i} \sum_{s=1}^{p_i} t\cdot x_{i,s,t} \leqslant \sum_{t=EFT_j}^{LFT_j} \sum_{s=1}^{p_j} \big(t-d_{\textit{j},\textit{s}}\big)\cdot x_{j,s,t},\; \forall i\in \mathrm{Pre}_j,\; \forall j\in J\ 
-\end{equation}\end{linenomath*}
+\end{equation}
 
 
 
