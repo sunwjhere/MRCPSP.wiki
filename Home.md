@@ -7,6 +7,13 @@ N. The resource availability of type r is represented by ar(t) at time step ∀t
 The mixed integer linear programming (MILP) for the multi-mode resource-constrained project scheduling problem (MRCPSP) is presented as follows, based on ([Klein 2000](https://www.springer.com/us/book/9780792386377); [Cheng et al. 2015](http://www.sciencedirect.com/science/article/pii/S0305054814001099)).
 
 Find
+![img](http://latex.codecogs.com/svg.latex?%5Cfrac%7B%5Csigma%7D%7B%5Cmu%7D)
+
+![img](http://latex.codecogs.com/svg.latex?x_%7Bj%2Cs%2Ct%7D%5Cin%5C%7B0%2C1%5C%7D%2C%5Cforallj%5CinJ%2C%5Cforalls%5Cin%5C%7B1%2C2%2C...%2Cp_j%5C%7D%2C%5C%5Cforall+t%5Cin%5BEFT_j%2CLFT_j%5D)
+
+
+
+
 
 \begin{equation}\label{eq:EQ01}
 x_{j,s,t}\in\{0, 1\},\; \forall j\in J,\; \forall s\in \{1,2,...,p_j\},\ \forall t\in[EFT_j,LFT_j]
